@@ -1,0 +1,13 @@
+Contract,TenureBand,customers,churned,churn_rate_pct,monthly_revenue_lost
+Month-to-month,0-12 months,1994,1024,51.4,68301.45
+Month-to-month,13-24 months,737,278,37.7,21980.3
+Month-to-month,25-48 months,802,264,32.9,22557.0
+Month-to-month,49-72 months,342,89,26.0,8008.35
+One year,0-12 months,124,13,10.5,652.8
+One year,13-24 months,197,16,8.1,1101.35
+One year,25-48 months,518,55,10.6,4521.35
+One year,49-72 months,634,82,12.9,7842.95
+Two year,0-12 months,68,0,0.0,0.0
+Two year,13-24 months,90,0,0.0,0.0
+Two year,25-48 months,274,6,2.2,384.15
+Two year,49-72 months,1263,42,3.3,3781.15

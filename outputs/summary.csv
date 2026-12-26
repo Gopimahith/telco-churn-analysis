@@ -1,0 +1,13 @@
+metric,value
+Customers,7043.0
+Churned customers,1869.0
+Churn rate (%),26.54
+Monthly revenue of all customers ($),456116.6
+Monthly revenue lost to churn ($),139130.85
+Share of monthly revenue lost (%),30.5
+High-risk customers,1994.0
+High-risk share of customers (%),28.31
+High-risk churn rate (%),51.35
+High-risk share of all churn (%),54.79
+High-risk customers still active,970.0
+Monthly revenue of those still active ($),47785.05
